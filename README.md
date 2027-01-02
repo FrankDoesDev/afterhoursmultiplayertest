@@ -4,7 +4,7 @@ A first-person shooter set in an office that is rearranged for every match. Ten 
 
 You start with nothing but your hands. Everything else is in a cupboard somewhere.
 
-### **[Download for Windows](https://github.com/FrankDoesDev/afterhoursmultiplayertest/releases/latest/download/After-Hours.zip)** (131 MB, free)
+### **[Download for Windows](https://github.com/FrankDoesDev/afterhoursmultiplayertest/releases/latest/download/After-Hours.zip)** (99 MB, free)
 
 This is a playtest, so expect rough edges. [What is new](https://github.com/FrankDoesDev/afterhoursmultiplayertest/releases/latest)
 
